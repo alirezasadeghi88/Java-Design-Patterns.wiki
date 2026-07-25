@@ -1,0 +1,1 @@
+The proxy creates an object of the class so that the client does not interact directly with the class. The client sends its requests to the proxy, and the proxy sends them to the main class.
