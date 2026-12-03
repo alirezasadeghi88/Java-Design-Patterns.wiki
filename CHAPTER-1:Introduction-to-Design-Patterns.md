@@ -41,5 +41,34 @@ Design patterns make it easier to reuse successful designs and architectures.
 
 ---
 
+## 1.4 How to select and use one
+
+- There are a number of design patterns to choose from; to choose one, you must have good knowledge of each one of them. There
+are many design patterns which look very similar to one another. They solve almost a similar type of design problem and also
+have similar implementation. One must have a very deep understanding of them in order to implement the correct design pattern
+for the specific design problem.
+First, you need to identify the kind of design problem you are facing. A design problem can be categorized into creational,
+structural, or behavioral. 
+
+---
+
+## 1.5 Categorization of patterns
+
+- Design patterns can be categorized in the following categories:
+• Creational patterns
+• Structural patterns
+• Behavior patterns
+
+### 1.5.1 Creational patterns
+
+- Creational design patterns are used to design the instantiation process of objects. The creational pattern uses the inheritance to
+vary the object creation.
+There are two recurring themes in these patterns. First, they all encapsulate knowledge about which concrete classes the system
+uses. Second, they hide how instances of these classes are created and put together. All the system at large knows about the
+objects is their interfaces as defined by abstract classes. Consequently, the creational patterns give you a lot of flexibility in what
+gets created, who creates it, how it gets created, and when.
+There can be some cases when two or more patterns looks fit as a solution to a problem. At other times, the two patterns
+complement each other for example; Builder can be used with other pattern to implements which components to get built.
+
 <img width="667" height="198" alt="image" src="https://github.com/user-attachments/assets/11a226b2-1c37-458e-b34a-f6610d44ec97" />
 
