@@ -55,8 +55,11 @@ structural, or behavioral.
 ## 1.5 Categorization of patterns
 
 - Design patterns can be categorized in the following categories:
+
 • Creational patterns
+
 • Structural patterns
+
 • Behavior patterns
 
 ### 1.5.1 Creational patterns
