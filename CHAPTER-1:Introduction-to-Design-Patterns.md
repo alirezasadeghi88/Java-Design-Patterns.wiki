@@ -41,6 +41,5 @@ Design patterns make it easier to reuse successful designs and architectures.
 
 ---
 
-
-    <img width="667" height="198" alt="image" src="https://github.com/user-attachments/assets/11a226b2-1c37-458e-b34a-f6610d44ec97" />
+<img width="667" height="198" alt="image" src="https://github.com/user-attachments/assets/11a226b2-1c37-458e-b34a-f6610d44ec97" />
 
