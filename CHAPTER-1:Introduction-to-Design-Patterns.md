@@ -24,3 +24,13 @@ abstract description of a design problem and how a general arrangement of elemen
 offs. They may address language and implementation issues as well. Since reuse is often a factor in object-oriented design, the
 consequences of a pattern include its impact on a system’s flexibility, extensibility, or portability. Listing these consequences
 explicitly helps you understand and evaluate them.
+
+
+
+
+
+
+
+
+<img width="667" height="198" alt="image" src="https://github.com/user-attachments/assets/11a226b2-1c37-458e-b34a-f6610d44ec97" />
+
