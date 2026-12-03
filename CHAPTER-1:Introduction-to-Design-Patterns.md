@@ -70,5 +70,26 @@ gets created, who creates it, how it gets created, and when.
 There can be some cases when two or more patterns looks fit as a solution to a problem. At other times, the two patterns
 complement each other for example; Builder can be used with other pattern to implements which components to get built.
 
+### 1.5.2 Structural patterns
+
+- Structural patterns are concerned with how classes and objects are composed to form larger structures. Structural class patterns
+use inheritance to compose interfaces or implementations. As a simple example, consider how multiple inheritance mixes two or
+more classes into one. The result is a class that combines the properties of its parent classes. This pattern is particularly useful
+for making independently developed class libraries work together.
+Rather than composing interfaces or implementations, structural object patterns describe ways to compose objects to realize new
+functionality. The added flexibility of object composition comes from the ability to change the composition at run-time, which
+is impossible with static class composition.
+
+### 1.5.3 Behavior patterns
+
+- Behavioral patterns are concerned with algorithms and the assignment of responsibilities between objects. Behavioral patterns
+describe not just patterns of objects or classes but also the patterns of communication between them. These patterns characterize
+complex control flow that’s difficult to follow at run-time. They shift your focus away from flow of control to let you concentrate
+just on the way objects are interconnected.
+
+---
+
 <img width="667" height="198" alt="image" src="https://github.com/user-attachments/assets/11a226b2-1c37-458e-b34a-f6610d44ec97" />
+
+---
 
