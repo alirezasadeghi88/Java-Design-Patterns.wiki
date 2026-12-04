@@ -13,3 +13,5 @@ incompatible interfaces. It allows to fix the interface between the objects and 
 classes directly.An adapter uses composition to store the object it is supposed to adapt, and when the adapter’s methods are called, it translates
 those calls into something the adapted object can understand and passes the calls on to the adapted object. The code that calls the
 adapter never needs to know that it’s not dealing with the kind of object it thinks it is, but an adapted object instead.
+
+<img width="618" height="253" alt="image" src="https://github.com/user-attachments/assets/31adcf7d-261e-40b4-89fb-91969f867a3a" />
