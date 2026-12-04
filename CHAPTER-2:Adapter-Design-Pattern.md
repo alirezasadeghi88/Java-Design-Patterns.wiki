@@ -15,3 +15,14 @@ those calls into something the adapted object can understand and passes the call
 adapter never needs to know that it’s not dealing with the kind of object it thinks it is, but an adapted object instead.
 
 <img width="618" height="253" alt="image" src="https://github.com/user-attachments/assets/31adcf7d-261e-40b4-89fb-91969f867a3a" />
+
+---
+
+## Class Adapter
+
+- There are two types of adapters, the object adapter, and the class adapter. So far, we have seen the example of the object adapter
+which use object’s composition, whereas, the class adapter relies on multiple inheritance to adapt one interface to another. As
+Java does not support multiple inheritance, we cannot show you an example of multiple inheritance, but you can keep this in
+mind and may implement it in one of your favorite Object Oriented Language like c++ which supports multiple inheritance.
+To implement a class adapter, an adapter would inherit publicly from Target and privately from Adaptee. As the result, adapter
+would be a subtype of Target, but not for Adaptee.
