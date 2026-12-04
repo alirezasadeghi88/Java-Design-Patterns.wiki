@@ -26,3 +26,19 @@ Java does not support multiple inheritance, we cannot show you an example of mul
 mind and may implement it in one of your favorite Object Oriented Language like c++ which supports multiple inheritance.
 To implement a class adapter, an adapter would inherit publicly from Target and privately from Adaptee. As the result, adapter
 would be a subtype of Target, but not for Adaptee.
+
+<img width="564" height="242" alt="image" src="https://github.com/user-attachments/assets/9127ed9e-d2fd-4f8c-ad3e-a7c35f512a2b" />
+
+---
+
+## When to use Adapter Pattern
+
+- The Adapter pattern should be used when: 
+
+• There is an existing class, and its interface does not match the one you need.
+
+• You want to create a reusable class that cooperates with unrelated or unforeseen classes, that is, classes that don’t necessarily
+have compatible interfaces.
+
+• There are several existing subclasses to be use, but it’s impractical to adapt their interface by subclassing every one. An object
+adapter can adapt the interface of its parent class.
